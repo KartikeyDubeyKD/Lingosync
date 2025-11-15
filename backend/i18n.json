@@ -1,0 +1,19 @@
+{
+  "version": "1.10",
+  "locale": {
+    "source": "en",
+    "targets": [
+      "es"
+    ]
+  },
+  "buckets": {
+    "app": {
+      "path": "src/locales",
+      "includes": [
+        "**/*.json"
+      ],
+      "format": "json"
+    }
+  },
+  "$schema": "https://lingo.dev/schema/i18n.json"
+}
